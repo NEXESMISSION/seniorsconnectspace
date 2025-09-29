@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Blog Post: Quelles Stratégies d'adaptation pendant les périodes de transition">
+    <meta name="keywords" content="seniors, coaching, blog, articles, transition, adaptation, bien vieillir">
+    <title>Blog Post: Stratégies d'adaptation - Senior Connect Space</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+
+        /* ==============================================
+        BASE STYLES
+        ==============================================
+        */
+        body {
+            background-color: var(--white); /* Changed to white for article page */
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+            font-size: clamp(14px, 1vw, 16px);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+        
+        /* ==============================================
+        BUTTONS & UI ELEMENTS
+        ==============================================
+        */
+        .section-badge {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 600;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+        }
+
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        /* ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* ==============================================
+        FOOTER STYLES
+        ==============================================
+        */
+        .footer-social-icon {
+            background-color: var(--off-white);
+            color: var(--near-black);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: var(--primary-green);
+            transform: scale(1.1);
+        }
+
+        /* ==============================================
+        BLOG POST SPECIFIC STYLES
+        ==============================================
+        */
+        .content-wrapper {
+            max-width: 980px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .article-content {
+            font-family: 'Merriweather', serif;
+        }
+        
+        .article-content p, .article-content li {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #374151; /* gray-700 */
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content ul {
+            list-style: none;
+            padding-left: 1.5rem;
+        }
+
+        .article-content ul li::before {
+            content: "•"; 
+            color: var(--primary-green);
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .article-content h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem; /* Increased size for better hierarchy */
+            color: #000000;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary-green);
+            padding-left: 1rem;
+        }
+        
+        .section-title {
+            display: inline-block;
+            background-color: var(--primary-green);
+            padding: 0.25rem 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            color: #374151;
+            margin-bottom: 2rem;
+        }
+        
+        .related-blogs-container {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .related-blogs-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .related-blog-item h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #1f2937; /* gray-800 */
+            margin: 0.75rem 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .related-blog-item p {
+            font-size: 0.95rem;
+            color: #4b5563; /* gray-600 */
+            line-height: 1.6;
+            font-family: 'Merriweather', serif;
+        }
+
+        .related-blog-item img {
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        .related-blog-item:hover img {
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 sm:space-y-20 md:space-y-24 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        
+        <!-- ================================================== -->
+        <!-- HEADER SECTION                                     -->
+        <!-- ================================================== -->
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="../index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="../index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="../a-propos.html" class="menu-link px-2 py-1 transition-colors">A propos</a>
+                <a href="../services.html" class="menu-link px-2 py-1 transition-colors">Services</a>
+                <a href="../test.html" class="menu-link px-2 py-1 transition-colors">Tests</a>
+                <a href="main.html" class="menu-link px-2 py-1 transition-colors" style="border-bottom: 2px solid var(--primary-green);">Blogs</a>
+                <a href="../contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="../index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="../a-propos.html" class="menu-link w-full text-center py-2 rounded-md">A propos</a>
+                    <a href="../services.html" class="menu-link w-full text-center py-2 rounded-md">Services</a>
+                    <a href="../test.html" class="menu-link w-full text-center py-2 rounded-md">Tests</a>
+                    <a href="main.html" class="menu-link w-full text-center py-2 rounded-md bg-gray-100">Blogs</a>
+                    <a href="../contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="content-wrapper px-4 sm:px-6 lg:px-8">
+            <main class="py-8">
+                <h1 class="main-title text-center mb-4">Stratégies d'adaptation</h1>
+                <p class="paragraph-text text-center text-lg italic mb-12">Les clés pour un équilibre de vie durable.</p>
+
+                <!-- Main Image -->
+                <div class="mb-8">
+                    <img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc17c64b495700e2f1bea0_Optimized-datPhoto1_5bec43dfda79f_N.webp" alt="Trois seniors souriants faisant des exercices physiques en extérieur." class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+
+                <!-- Article Body -->
+                <article class="article-content">
+                    <p>
+                        L’art de bien vieillir ne se résume pas à une simple question de génétique ou de chance. C’est avant tout une démarche proactive, une quête d’équilibre entre le corps, l’esprit et le cœur. En adoptant des stratégies réfléchies, il est possible de traverser les années avec vitalité, sérénité et un sentiment d’accomplissement. Loin de l'idée de figer le temps, il s'agit d'apprendre à danser avec lui, en adaptant nos habitudes pour préserver notre autonomie et notre joie de vivre.
+                    </p>
+                    <p>
+                        Le vieillissement est un processus naturel qui implique des changements physiques, psychologiques et sociaux. Plutôt que de les subir, nous pouvons les anticiper et les accompagner. Cela demande une approche holistique, où l'activité physique, la stimulation intellectuelle et les liens sociaux s'entremêlent pour former un filet de sécurité solide. Ce guide explore les piliers fondamentaux de cet équilibre, offrant des clés concrètes pour faire de chaque nouvelle étape de la vie une source d’épanouissement.
+                    </p>
+
+                    <!-- Inline Image -->
+                    <div class="my-8 text-center">
+                        <img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68c17f450a3d9fad325447d7_jodie-cook-pqt5JEKRJaw-unsplash%201%20(1).png" alt="Un bureau organisé avec un ordinateur portable, un cahier vert et un téléphone." class="max-w-md mx-auto w-full h-auto rounded-lg shadow-sm">
+                    </div>
+
+                    <p>
+                        Voici quelques axes de réflexion, conçus pour vous inspirer à cultiver un bien-être durable :
+                    </p>
+                    <ul>
+                        <li><strong>Activité physique régulière :</strong> La base de la vitalité, essentielle pour maintenir la force, la souplesse et l’équilibre.</li>
+                        <li><strong>Alimentation saine et adaptée :</strong> Un carburant de qualité pour un corps et un esprit performants.</li>
+                        <li><strong>Stimulation cognitive :</strong> La curiosité comme remède à l’usure du temps, pour garder un esprit vif et alerte.</li>
+                        <li><strong>Vie sociale épanouie :</strong> Le pouvoir des liens humains pour nourrir l’âme et combattre l’isolement.</li>
+                        <li><strong>Gestion du stress et sommeil :</strong> Deux piliers pour préserver son énergie et sa santé mentale.</li>
+                    </ul>
+                    <h2>1. Maintenir son corps en mouvement</h2>
+                    <p>
+                        L'activité physique est sans conteste le pilier le plus important du bien vieillir. Elle aide à préserver la masse musculaire, la densité osseuse et la mobilité articulaire, réduisant ainsi considérablement le risque de chutes et de fractures. Mais ses bienfaits vont bien au-delà : le sport améliore la santé cardiovasculaire, régule l'humeur et favorise un sommeil de qualité. L'essentiel est de choisir une activité que l'on aime pour garantir la régularité. Marche, natation, yoga, tai-chi ou même jardinage : tout est bon pour rester actif !
+                    </p>
+
+                    <h2>2. Nourrir son esprit et sa curiosité</h2>
+                    <p>
+                        Le cerveau est un muscle qui a besoin d'être entraîné. Pour maintenir ses fonctions cognitives, il est crucial de le stimuler en continu. Apprendre une nouvelle langue, se mettre à un instrument de musique, lire, faire des mots croisés, ou suivre des conférences sont autant de moyens efficaces de créer de nouvelles connexions neuronales. La curiosité est un puissant moteur de jeunesse. En restant ouvert au monde et aux autres, on continue d'apprendre et de s'émerveiller, ce qui donne un sens profond au quotidien.
+                    </p>
+                    
+                    <h2>3. Cultiver ses liens sociaux</h2>
+                    <p>
+                        L’être humain est un être social. L’isolement est l’un des plus grands ennemis du bien-être, surtout avec l’avancée en âge. Entretenir des relations riches et variées avec sa famille, ses amis et sa communauté est fondamental. Participer à des activités de groupe, faire du bénévolat ou simplement prendre le temps d’appeler un proche permet de se sentir connecté et utile. Le partage, l’écoute et le rire sont des remèdes puissants contre la morosité.
+                    </p>
+                    
+                    <h2>4. Être flexible et s'adapter</h2>
+                    <p>
+                        La vie est faite de changements, et la capacité à s'adapter est une compétence précieuse. Accepter que certaines capacités évoluent, savoir demander de l'aide quand c'est nécessaire et être prêt à essayer de nouvelles choses sont des signes de grande force. La flexibilité ne concerne pas seulement le corps, mais aussi l'esprit. C'est savoir ajuster ses objectifs et trouver de nouvelles sources de satisfaction.
+                    </p>
+
+                    <h2>5. Adopter une approche positive</h2>
+                    <p>
+                        Enfin, l'attitude compte énormément. Voir le verre à moitié plein, pratiquer la gratitude et se concentrer sur les aspects positifs de son existence a un impact direct sur la santé physique et mentale. Le vieillissement n'est pas une fin, mais une nouvelle étape riche en opportunités. C’est le moment idéal pour se consacrer à ses passions, transmettre son expérience et profiter pleinement de chaque instant.
+                    </p>
+                </article>
+
+            </main>
+        </div>
+        
+        <!-- Related Blogs Section -->
+        <section class="w-full bg-gray-50 py-16 mt-8 rounded-2xl">
+            <div class="content-wrapper px-4 sm:px-6 lg:px-8">
+                <h2 class="section-title">Autres blogs</h2>
+                <div class="related-blogs-container">
+                    <!-- Blog Item 1 -->
+                    <div class="related-blog-item">
+                         <a href="blog4.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc18481a6e868cb3c37907_coaching-senior-marseille-agreage-mireille-bichaud.jpg" alt="Les avantages du coaching pour les seniors" class="w-full h-40 object-cover"></a>
+                        <h3>Les avantages du coaching pour les seniors</h3>
+                        <p>À l'heure de la retraite, les seniors font face à des défis uniques mais aussi à de nouvelles opportunités.</p>
+                    </div>
+
+                    <!-- Blog Item 2 -->
+                    <div class="related-blog-item">
+                        <a href="blog2.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc162484a185dcb51e068f_Coach6.jpg" alt="Coach en Développement Transformationnel" class="w-full h-40 object-cover"></a>
+                        <h3>Coach en Développement Transformationnel</h3>
+                        <p>Pourquoi est-ce important pour les séniors de faire appel à un Coach en Développement Transformationnel.</p>
+                    </div>
+
+                    <!-- Blog Item 3 -->
+                    <div class="related-blog-item">
+                         <a href="blog3.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc18f6a4b0ecb6795280e0_connaissance-soi.jpg" alt="De l'Auto-conscience à la Connaissance de Soi" class="w-full h-40 object-cover"></a>
+                        <h3>De l'Auto-conscience à la Connaissance de Soi</h3>
+                        <p>La distinction entre Conscience de soi et Connaissance de soi est fondamentale en développement personnel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================== -->
+        <!-- FOOTER                                           -->
+        <!-- ================================================== -->
+        <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+            <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                        <ul class="space-y-2">
+                            <li><a href="../index.html" class="hover:underline">Accueil</a></li>
+                            <li><a href="../a-propos.html" class="hover:underline">À Propos</a></li>
+                            <li><a href="../services.html" class="hover:underline">Services</a></li>
+                            <li><a href="../contact.html" class="hover:underline">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                        <ul class="space-y-3">
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-300">
+                <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                    <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                    <span>© 2024 Senior Connect Space</span>
+                    <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- End of max-w-7xl container -->
+    
+    <script>
+        // --- Mobile Menu Script ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuToggle && mobileMenu) {
+            menuToggle.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+            window.addEventListener('click', (e) => { if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) { mobileMenu.classList.add('hidden'); } });
+        }
+    </script>
+</body>
+</html>
+

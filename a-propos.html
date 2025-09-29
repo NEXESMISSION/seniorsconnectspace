@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Senior Connect Space - À propos de notre mission d'accompagnement sur mesure pour les séniors">
+    <meta name="keywords" content="seniors, coaching, accompagnement, transition, retraite, consulting, formation, à propos">
+    <title>À Propos - Senior Connect Space</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 
+        ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+
+        /* Custom styles for Qui sommes-nous section */
+        .text-custom-green {
+            color: #B4E031;
+        }
+        .bg-custom-green {
+            background-color: #B4E031;
+        }
+        .star-icon {
+            color: #B4E031;
+        }
+        .footer-social-icon {
+            color: #1a1a1a;
+            background-color: #f3f4f6;
+            border-radius: 50%;
+            padding: 8px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: #B4E031;
+        }
+        .footer-social-icon.facebook:hover { color: #1a1a1a; }
+        .footer-social-icon.instagram:hover { color: #1a1a1a; }
+        .footer-social-icon.twitter:hover { color: #1a1a1a; }
+        .footer-social-icon.linkedin:hover { color: #1a1a1a; }
+        
+        /* 
+        ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* Button Styles */
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+
+        /* 
+        ==============================================
+        BASE STYLES
+        ==============================================
+        */
+        html {
+            font-size: 100%; /* Set base font size to ensure consistency */
+        }
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; /* System font fallbacks that closely match */
+            color: #1a1a1a;
+            font-size: clamp(15px, 1vw, 18px);
+            line-height: 1.6;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+        /* 
+        ==============================================
+        HEADER & NAVIGATION STYLES
+        ==============================================
+        */
+        .header-bg {
+            background-color: #ffffff;
+        }
+        .contact-button {
+            background-color: #212121;
+            color: #B4E031;
+            font-size: 1rem;
+        }
+        .contact-button:hover {
+            background-color: #333333;
+        }
+        .menu-toggle-button {
+            color: #212121;
+        }
+        .menu-link {
+            color: #212121;
+            font-size: 1rem;
+        }
+        .menu-link:hover {
+            color: #1a1a1a;
+        }
+        /* 
+        ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+        
+        /* 
+        ==============================================
+        HERO SECTION STYLES
+        ==============================================
+        */
+        .section-badge {
+            background-color: #B4E031;
+            color: #212121;
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+            display: inline-block;
+        }
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        /* 
+        ==============================================
+        CARD & SECTION BACKGROUNDS
+        ==============================================
+        */
+        .highlight-bg {
+            background-color: #B4E031;
+            color: #212121;
+        }
+        .card-bg {
+            background-color: #ffffff;
+        }
+        
+        /* 
+        ==============================================
+        ABOUT PAGE SPECIFIC STYLES
+        ==============================================
+        */
+        .about-principle {
+            border-left: 4px solid #B4E031;
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .about-principle-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #212121;
+        }
+        
+        .about-text {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: #4B5563;
+            max-width: 70ch;
+            margin-bottom: 1.5rem;
+        }
+        
+        .newsletter-form {
+            background-color: #ffffff;
+            border-radius: 9999px;
+            overflow: hidden;
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .newsletter-input {
+            flex-grow: 1;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            outline: none;
+        }
+        
+        .newsletter-button {
+            background-color: #B4E031;
+            color: #212121;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="a-propos.html" class="menu-link px-2 py-1 transition-colors" style="border-bottom: 2px solid var(--primary-green);">A propos</a>
+                <a href="services.html" class="menu-link px-2 py-1 transition-colors">Services</a>
+                <a href="test.html" class="menu-link px-2 py-1 transition-colors">Tests</a>
+                <a href="blogs/main.html" class="menu-link px-2 py-1 transition-colors">Blogs</a>
+                <a href="contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="a-propos.html" class="menu-link w-full text-center py-2 rounded-md bg-gray-100">A propos</a>
+                    <a href="services.html" class="menu-link w-full text-center py-2 rounded-md">Services</a>
+                    <a href="test.html" class="menu-link w-full text-center py-2 rounded-md">Tests</a>
+                    <a href="blogs/main.html" class="menu-link w-full text-center py-2 rounded-md">Blogs</a>
+                    <a href="contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="w-full flex flex-col items-center text-center p-4 md:p-8 lg:p-10 max-w-full overflow-hidden">
+             <!-- Hero Title -->
+             <div class="section-badge rounded-full px-6 py-2 mb-8 inline-block shadow-md">
+                <h1 class="main-title">À propos de nous</h1>
+             </div>
+
+            <!-- Hero Text -->
+            <h2 class="main-title leading-tight mb-8 max-w-4xl">
+                « Seniors épanouis, seniors actifs : votre espace digital »
+            </h2>
+
+            <!-- Hero Subtext with Image -->
+            <div class="flex flex-col md:flex-row gap-8 items-center justify-center mb-12">
+                <!-- Tarek Image -->
+                <div class="md:w-1/3 lg:w-1/4">
+                    <img src="https://i.ibb.co/VW0TccP2/Tarek-LOUSSAIEF.png" alt="Tarek Loussaief" class="rounded-lg shadow-lg w-full max-w-[250px] mx-auto">
+                </div>
+                
+                <!-- Text Content -->
+                <div class="md:w-2/3 lg:w-3/4 text-left">
+                    <p class="paragraph-text text-gray-600 text-base sm:text-lg md:text-xl leading-relaxed mb-6">
+                        Je suis Tarek Loussaief, Coach certifié ICF en Développement Transformationnel Durable, Psychologue d'Education de formation, j'ai pris la responsabilité de plusieurs départements en tant que Directeur Général au sein du Ministère de l'Education; je suis formateur agrée CNFCPP expert en Transition et Changements personnel et professionnel depuis plus de 30ans.
+                    </p>
+                    <p class="paragraph-text text-gray-600 text-base sm:text-lg md:text-xl leading-relaxed">
+                        J'ai crée le site seniorsconnectspace en 2025, c'est un site web dédié aux personnes de plus de 50 ans, il représente bien plus qu'un simple espace en ligne : c'est une véritable porte ouverte vers l'information, l'accompagnement et le lien social. Il permet d'accéder facilement à des ressources adaptées à leurs besoins, qu'il s'agisse de conseils pour mieux vivre la retraite, de programmes de coaching pour maintenir équilibre et motivation, ou encore d'outils pour développer de nouveaux projets personnels.
+                    </p>
+                </div>
+            </div>
+
+
+        </main>
+
+        <!-- Section 9: Qui sommes-nous? -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="section-heading text-center">
+                    <span class="text-custom-green">Qui sommes-nous?</span>
+                </h2>
+                <h3 class="main-title text-center mt-2 italic">
+                    Pourquoi seniorsconnectspace?
+                </h3>
+                <div class="text-center max-w-4xl mx-auto mt-4 text-gray-700">
+                    <p class="mb-4">La retraite ou le passage à une nouvelle étape de vie est une chance unique de vous <strong>réinventer</strong>. Mais c'est aussi un moment qui peut soulever des doutes : perte de repères, solitude, baisse de motivation.</p>
+                    <p>C'est là que le <strong>coaching pour séniors</strong> intervient.</p>
+                    <p class="mt-4">Grâce à notre site en ligne, vous bénéficiez d'un accompagnement personnalisé pour :</p>
+                    <ul class="list-none text-left inline-block mt-2 space-y-2 text-sm">
+                        <li>- Retrouver confiance en vous et en vos capacités</li>
+                        <li>- Retrouver de nouveaux projets motivants</li>
+                        <li>- Maintenir votre bien-être physique et mental</li>
+                        <li>- Créer de nouveaux liens et rester actif dans la société</li>
+                    </ul>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-center mt-12">
+                    <!-- Left Section -->
+                    <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                        <div class="bg-custom-green p-6 rounded-3xl w-full max-w-xs shadow-lg mb-8">
+                            <span class="text-6xl font-bold text-gray-800">16</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-3xl w-full max-w-xs shadow-lg">
+                            <div class="flex items-center mb-4">
+                                <img src="https://placehold.co/100x100" alt="Team Members" class="rounded-full mr-4 hidden">
+                                <div class="text-sm text-gray-600">
+                                    Les membres dévoués de notre équipe ont joué un rôle essentiel dans le développement de nos services de coaching, en apportant leur expertise et leur créativité pour élaborer des solutions sur mesure qui produisent des résultats concrets pour nos clients.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center Section -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://i.ibb.co/LDcvGrHg/68cd28cfceada1605b9c49b5-Homme-connect-2-1.png" alt="Homme connecté" class="rounded-3xl shadow-lg mb-8">
+                        <div class="bg-custom-green p-6 rounded-3xl w-full max-w-xs shadow-lg text-center">
+                            <span class="text-6xl font-bold text-gray-800">236+</span>
+                            <p class="text-sm font-semibold text-gray-800 mt-2">clients satisfaits</p>
+                            <p class="text-xs text-gray-700 mt-2">
+                                Nous avons eu le privilège de collaborer avec un public très varié, composé d'entrepreneurs, de dirigeants d'entreprise, de fonctionnaires, des hommes et des femmes d'affaires, des retraités, chacun avec ses propres défis et aspirations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Section -->
+                    <div class="flex flex-col items-center md:items-end text-center md:text-right">
+                        <div class="bg-gray-800 text-white p-6 rounded-3xl w-full max-w-xs shadow-lg mb-8">
+                            <span class="text-6xl font-bold text-custom-green">98%</span>
+                            <p class="text-sm font-semibold mt-2">Taux de satisfaction</p>
+                            <p class="text-xs mt-2 text-gray-400">
+                                Grâce à nos programmes sur mesure, un taux de satisfaction client impressionnant de 98%, reflétant notre engagement envers l'excellence et la recherche de nos stratégies pour atteindre les objectifs de nos clients.
+                            </p>
+                        </div>
+                        <div class="bg-white p-4 rounded-3xl w-full max-w-xs shadow-lg">
+                            <img src="https://i.ibb.co/mF1PQT4F/68cd288bb92754a4e60e498c-Gemini-coaching-rlk7bwrlk7bwrlk7.png" alt="Coaching seniors" class="rounded-3xl w-full h-auto">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <div class="my-20 max-w-4xl mx-auto p-4 md:p-8 lg:p-10">
+            <h3 class="main-title mb-8 text-center">Avec qui vous allez coopérer?</h3>
+            <h2 class="playfair italic text-4xl sm:text-5xl md:text-6xl mb-5 text-center text-[#212121]">Notre équipe</h2>
+            <p class="text-center text-base sm:text-lg md:text-xl text-[#212121] mb-12">Rencontrez nos spécialistes</p>
+            
+            <div class="w-full max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tarek Loussaief Card -->
+                <div class="flex flex-col items-center">
+                    <div class="w-full max-w-sm rounded-xl overflow-hidden shadow-2xl">
+                        <div class="w-full aspect-square overflow-hidden rounded-t-xl">
+                            <img src="https://i.ibb.co/VW0TccP2/Tarek-LOUSSAIEF.png" alt="Tarek Loussaief" class="w-full h-full object-cover">
+                        </div>
+                        <div class="bg-white p-6 text-left rounded-b-xl flex flex-col items-start">
+                            <div class="w-full text-center">
+                                <span class="section-badge font-semibold text-lg inline-block mb-4">Tarek LOUSSAIEF</span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-[#212121] mb-2">Coach Certifié ICF Formateur agréé CNFCPP</h3>
+                            <p class="text-base mt-3 leading-relaxed text-[#212121]">
+                                Expert en développement Transitionnel et du Changement. J'accompagne les personnes de plus de 50 ans durant les périodes de transition et du changement personnelle, professionnelle et sociale (départ à la retraite, Réorientation de carrière, Mutation professionnelle, Rupture sociale, Changement de statut personnel et social...)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formateurs Card -->
+                <div class="flex flex-col items-center">
+                    <div class="w-full max-w-sm rounded-xl overflow-hidden shadow-2xl">
+                        <div class="w-full aspect-square overflow-hidden rounded-t-xl">
+                            <img src="https://i.ibb.co/d4D9SDcf/Formateurs.jpg" alt="Formateurs" class="w-full h-full object-cover">
+                        </div>
+                        <div class="bg-white p-6 text-left rounded-b-xl flex flex-col items-start">
+                            <div class="w-full text-center">
+                                <span class="section-badge font-semibold text-lg inline-block mb-4">Formateurs</span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-[#212121] mb-2">Formateurs agréés CNFCPP</h3>
+                            <p class="text-base mt-3 leading-relaxed text-[#212121]">
+                                Experts en Développement des Softs Skills
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Conseillers Card -->
+                <div class="flex flex-col items-center">
+                    <div class="w-full max-w-sm rounded-xl overflow-hidden shadow-2xl">
+                        <div class="w-full aspect-square overflow-hidden rounded-t-xl">
+                            <img src="https://i.ibb.co/Wpqq5qsc/Conseillers.jpg" alt="Conseillers" class="w-full h-full object-cover">
+                        </div>
+                        <div class="bg-white p-6 text-left rounded-b-xl flex flex-col items-start">
+                            <div class="w-full text-center">
+                                <span class="section-badge font-semibold text-lg inline-block mb-4">Conseillers</span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-[#212121] mb-2">D'une grande expertise internationale</h3>
+                            <p class="text-base mt-3 leading-relaxed text-[#212121]">
+                                Domaines de l'accompagnement, de la Psychologie, de l'Andragogie, de l'Education
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Nos valeurs Section -->
+        <div class="max-w-6xl mx-auto my-20">
+            <!-- Section du Titre et de la Tagline (avec nouveau fond vert) -->
+            <header class="text-center mb-12 py-10 rounded-3xl shadow-lg" style="background-color: #E0EC98;">
+                
+                <!-- Bannière du titre "Nos Valeurs" avec couleur d'accent vert principal (Maintenant un bloc) -->
+                <div class="block mx-auto px-8 py-2 rounded-full shadow-lg w-fit mb-4" style="background-color: #B4E031;">
+                    <h1 class="primary-title-font text-3xl md:text-4xl text-gray-800">Nos valeurs</h1>
+                </div>
+                
+                <!-- Tagline : Le texte est plus grand et isolé comme dans l'image -->
+                <div class="relative inline-block px-4 py-2 mt-4">
+                     <p class="primary-title-font text-4xl md:text-5xl text-gray-700 leading-snug">
+                        "Le coaching qui respecte votre histoire et révèle votre potentiel."
+                    </p>
+                </div>
+            </header>
+
+            <!-- Conteneur des Trois Valeurs (Grille Responsive) -->
+            <main class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
+
+                <!-- 1. La Confidentialité (Nouveau fond vert principal) -->
+                <div class="p-6 rounded-2xl shadow-xl border border-gray-100" style="background-color: #B4E031;">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-900 leading-snug">La Confidentialité, une valeur fondamentale</h2>
+                    
+                    <!-- Texte Justifié pour coller à l'image -->
+                    <p class="secondary-text-font text-gray-900 mb-6 text-sm" style="text-align: justify;">
+                        Dans le cadre du coaching, tout ce que vous partagez reste <strong>strictement confidentiel</strong>. Vos paroles, vos expériences et vos réflexions appartiennent à un espace sûr et protégé.
+                    </p>
+                    
+                    <p class="secondary-text-font text-gray-900 font-semibold mb-2 text-sm">Le coach s'engage à :</p>
+                    
+                    <!-- Liste avec alignement du texte comme dans l'image -->
+                    <ul class="list-none space-y-2 secondary-text-font text-gray-900 text-sm pl-0">
+                        <li class="flex">
+                            <span class="font-bold text-lg leading-none mr-2">*</span> 
+                            Ne jamais divulguer d'informations personnelles sans votre accord.
+                        </li>
+                        <li class="flex">
+                            <span class="font-bold text-lg leading-none mr-2">*</span> 
+                            Respecter un cadre éthique et professionnel basé sur la discrétion.
+                        </li>
+                        <li class="flex">
+                            <span class="font-bold text-lg leading-none mr-2">*</span> 
+                            Garantir un environnement où vous pouvez vous exprimer librement, sans crainte de jugement ni de diffusion.
+                        </li>
+                    </ul>
+                    
+                    <p class="secondary-text-font text-gray-900 mt-6 text-sm" style="text-align: justify;">
+                        La confidentialité est la condition essentielle pour bâtir une <strong>relation de confiance</strong> et vous permettre d'avancer en toute sérénité.
+                    </p>
+                </div>
+
+                <!-- 2. L'Ecoute Bienveillante (Fond Blanc Cassé) -->
+                <div class="p-6 rounded-2xl shadow-xl border border-gray-100 flex flex-col justify-center" style="background-color: #fcfcfc;">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-900">L'Ecoute Bienveillante</h2>
+                    
+                    <!-- Texte centré dans la zone comme dans l'image -->
+                    <p class="secondary-text-font text-gray-900 text-sm mt-8 mx-auto max-w-[80%]" style="text-align: justify;">
+                        Le coaching repose sur une <strong>écoute attentive</strong> et <strong>sans jugement</strong>. La <strong>bienveillance</strong> crée un climat de confiance, indispensable pour permettre au coaché de s'exprimer librement et de progresser à son rythme.
+                    </p>
+                </div>
+
+                <!-- 3. Le Respect et l'Autonomie (Nouveau fond vert principal) -->
+                <div class="p-6 rounded-2xl shadow-xl border border-gray-100" style="background-color: #B4E031;">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-900 leading-snug">Le Respect et l'Autonomie</h2>
+                    
+                    <!-- Texte Justifié pour coller à l'image -->
+                    <p class="secondary-text-font text-gray-900 mb-6 text-sm" style="text-align: justify;">
+                        Chaque personne a son histoire, ses expériences et ses choix de vie. Le coaching valorise cette singularité, en respectant l'identité, les besoins et le rythme du coaché, sans chercher à imposer un modèle.
+                    </p>
+                    
+                    <!-- Texte Justifié pour coller à l'image -->
+                    <p class="secondary-text-font text-gray-900 text-sm" style="text-align: justify;">
+                        L'objectif du coaching n'est pas de donner des réponses toutes faites, mais de renforcer la capacité du coaché à trouver ses <strong>propres solutions</strong>, à prendre <strong>confiance</strong> et à avancer de manière <strong>autonome</strong> dans ses projets.
+                    </p>
+                </div>
+
+            </main>
+            
+            <!-- NOUVELLE SECTION CONTACT -->
+            <section class="mt-16 p-6 md:p-12 bg-white rounded-3xl shadow-2xl border border-gray-100 mb-20">
+                <!-- La grille passe de 2 colonnes (lg) à 1 colonne (mobile) -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    
+                    <!-- Colonne Gauche : Texte et Boutons -->
+                    <div class="flex flex-col justify-center">
+                        
+                        <!-- Titre "Contact" encadré en vert principal -->
+                        <div class="inline-block px-4 py-1 rounded-lg shadow-md mb-6 w-fit" style="background-color: #B4E031;">
+                            <h3 class="text-3xl font-bold text-gray-900">Contact</h3>
+                        </div>
+                        
+                        <!-- Phrase d'accroche manuscrite -->
+                        <p class="primary-title-font text-4xl md:text-5xl text-gray-800 leading-snug mb-8">
+                            Ne restez pas seul(e) face aux changements
+                        </p>
+                        
+                        <!-- Paragraphe descriptif -->
+                        <p class="secondary-text-font text-gray-700 mb-10 max-w-md">
+                            Un coach spécialisé vous accompagne pas à pas pour transformer vos défis en opportunités. Parce que chaque âge de la vie mérite son épanouissement, et le vôtre commence ici.
+                        </p>
+                        
+                        <!-- Boutons d'action -->
+                        <div class="flex space-x-4">
+                            <a href="contact.html" class="px-6 py-3 bg-gray-900 text-white font-semibold rounded-lg shadow-lg hover:bg-gray-700 transition duration-200 inline-block text-center">
+                                Contact
+                            </a>
+                            <a href="tel:+21694307163" class="px-6 py-3 border border-gray-900 text-gray-900 font-semibold rounded-lg hover:bg-gray-100 transition duration-200 inline-block text-center">
+                                Appel téléphonique
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Image de la Coach -->
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <img 
+                            src="https://i.ibb.co/b5RwzK8Q/68c590aa3d891d36ec3beefd-Image3-IA-femme-News.png" 
+                            alt="Coach professionnelle souriante devant un écran d'ordinateur, symbolisant l'accompagnement" 
+                            class="w-full h-auto object-cover lg:h-full"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/f3f4f6/374151?text=Image+Coach+Non+Trouvee'"
+                        >
+                    </div>
+                </div>
+            </section>
+            <!-- FIN SECTION CONTACT -->
+        </div>
+
+    </div><!-- End of max-w-7xl container -->
+
+    <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+        <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:underline">Accueil</a></li>
+                        <li><a href="a-propos.html" class="hover:underline">À Propos</a></li>
+                        <li><a href="services.html" class="hover:underline">Services</a></li>
+                        <li><a href="test.html" class="hover:underline">Tests</a></li>
+                        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Contact</h5>
+                    <ul class="space-y-2">
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-phone text-lg"></i></span>
+                            <a href="tel:+21694307163" class="hover:underline">+21694307163</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-envelope text-lg"></i></span>
+                            <a href="mailto:tarelous@gmail.com" class="hover:underline">tarelous@gmail.com</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-map-marker-alt text-lg"></i></span>
+                            <span>4bis, Rue les Violettes; Ennekhilette, 2083 Ariana</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                        <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-8 border-gray-300">
+            <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                <span>© 2024 Senior Connect Space</span>
+                <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font loading script to reduce FOUT -->    
+    <script>
+        // Mobile menu functionality
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        window.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Font loader to handle font loading events
+        if ('fonts' in document) {
+            Promise.all([
+                document.fonts.load('1em Inter'),
+                document.fonts.load('1em Great Vibes'),
+                document.fonts.load('1em Gelasio'),
+                document.fonts.load('1em Playfair Display'),
+                document.fonts.load('1em Montserrat'),
+                document.fonts.load('1em Italiana')
+            ]).then(() => {
+                document.documentElement.classList.add('fonts-loaded');
+            });
+        } else {
+            // Fallback for browsers without font loading API
+            document.documentElement.classList.add('fonts-loaded');
+        }
+    </script>
+</body>
+</html>

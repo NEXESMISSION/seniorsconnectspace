@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Blog Post: La Retraite Professionnelle - Enjeux et Défis.">
+    <meta name="keywords" content="seniors, coaching, retraite, transition professionnelle, enjeux, défis, bien-être">
+    <title>Blog Post: La Retraite Professionnelle - Senior Connect Space</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+
+        /* ==============================================
+        BASE STYLES
+        ==============================================
+        */
+        body {
+            background-color: var(--white); /* Changed to white for article page */
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+            font-size: clamp(14px, 1vw, 16px);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+        
+        /* ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* Button Styles */
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        /* ==============================================
+        FOOTER STYLES
+        ==============================================
+        */
+        .footer-social-icon {
+            background-color: var(--off-white);
+            color: var(--near-black);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: var(--primary-green);
+            transform: scale(1.1);
+        }
+
+        /* ==============================================
+        BLOG POST SPECIFIC STYLES
+        ==============================================
+        */
+        .content-wrapper {
+            max-width: 980px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .article-content {
+            font-family: 'Merriweather', serif;
+        }
+        
+        .article-content p, .article-content li {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #374151; /* gray-700 */
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content ul {
+            list-style: none;
+            padding-left: 1.5rem;
+        }
+
+        .article-content ul li::before {
+            content: "•"; 
+            color: var(--primary-green);
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .article-content h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: #000000;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary-green);
+            padding-left: 1rem;
+        }
+        
+        .section-title {
+            display: inline-block;
+            background-color: var(--primary-green);
+            padding: 0.25rem 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            color: #374151;
+            margin-bottom: 2rem;
+        }
+        
+        .related-blogs-container {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .related-blogs-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .related-blog-item h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #1f2937;
+            margin: 0.75rem 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .related-blog-item p {
+            font-size: 0.95rem;
+            color: #4b5563;
+            line-height: 1.6;
+            font-family: 'Merriweather', serif;
+        }
+
+        .related-blog-item img {
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        .related-blog-item:hover img {
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 sm:space-y-20 md:space-y-24 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        
+        <!-- ================================================== -->
+        <!-- HEADER SECTION                                     -->
+        <!-- ================================================== -->
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="../index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="../index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="../a-propos.html" class="menu-link px-2 py-1 transition-colors">A propos</a>
+                <a href="../services.html" class="menu-link px-2 py-1 transition-colors">Services</a>
+                <a href="../test.html" class="menu-link px-2 py-1 transition-colors">Tests</a>
+                <a href="main.html" class="menu-link px-2 py-1 transition-colors" style="border-bottom: 2px solid var(--primary-green);">Blogs</a>
+                <a href="../contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="../index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="../a-propos.html" class="menu-link w-full text-center py-2 rounded-md">A propos</a>
+                    <a href="../services.html" class="menu-link w-full text-center py-2 rounded-md">Services</a>
+                    <a href="../test.html" class="menu-link w-full text-center py-2 rounded-md">Tests</a>
+                    <a href="main.html" class="menu-link w-full text-center py-2 rounded-md bg-gray-100">Blogs</a>
+                    <a href="../contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="content-wrapper px-4 sm:px-6 lg:px-8">
+            <main class="py-8">
+                <h1 class="main-title text-center mb-4">La Retraite Professionnelle : Enjeux et Défis</h1>
+                
+                <!-- Main Image -->
+                <div class="mb-8">
+                    <img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc16b284a185dcb51e3a53_b2f8fc7904a8c5d081b962ccfd5f1a23-760x508.jpg" alt="La Retraite Professionnelle : Enjeux et Défis" class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+
+                <!-- Article Body -->
+                <article class="article-content">
+                    <p>
+                        De ce fait, la retraite peut provoquer plusieurs chamboulements et défis. L'accès à la retraite est une opportunité de changement, voire une nouvelle étape de vie. C’est un moment important où il est essentiel de reconnaître et de célébrer les réalisations passées tout en se tournant vers l’avenir avec optimisme et curiosité. La retraite, loin d'être une fin en soi, est une porte ouverte vers de nouvelles passions, de nouveaux apprentissages et des relations sociales enrichies. C'est l'occasion de se réinventer, de prendre soin de soi et de donner un nouveau sens à son quotidien.
+                    </p>
+                    <p>
+                        Pour que cette transition soit vécue de manière positive et épanouissante, il est crucial de bien l'anticiper. Cela implique de réfléchir à ses envies, de planifier ses activités et de maintenir une vie sociale active. Que ce soit en s'engageant dans le bénévolat, en voyageant, en se consacrant à un hobby ou en passant plus de temps avec ses proches, les possibilités sont infinies. La clé est de rester acteur de sa vie, en faisant des choix alignés avec ses valeurs et ses désirs profonds.
+                    </p>
+
+                    <h2>Anticiper pour mieux vivre sa retraite</h2>
+                    <p>
+                        Une retraite réussie se prépare bien en amont. Il est conseillé de commencer à réfléchir à ses projets plusieurs années avant la date effective. Quels sont vos rêves ? Vos passions inexplorées ? Envisager sa retraite comme un projet de vie permet de se projeter positivement et de réduire l'anxiété liée à l'inconnu.
+                    </p>
+
+                    <h2>Maintenir une vie sociale active</h2>
+                    <p>
+                        Le travail est souvent un lieu de socialisation important. À la retraite, il est essentiel de cultiver ses amitiés et de créer de nouveaux liens. S'inscrire à des clubs, participer à des activités de groupe ou s'investir dans la vie de sa commune sont d'excellents moyens de rester connecté et de lutter contre l'isolement.
+                    </p>
+                    
+                    <!-- Inline Image -->
+                    <div class="my-8 text-center">
+                        <img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68c17f450a3d9fad325447d7_jodie-cook-pqt5JEKRJaw-unsplash%201%20(1).png" alt="La Retraite Professionnelle : Enjeux et Défis" class="max-w-md mx-auto w-full h-auto rounded-lg shadow-sm">
+                    </div>
+
+                    <h2>Donner un nouveau sens à son quotidien</h2>
+                    <p>
+                        La retraite offre le temps de se consacrer à ce qui compte vraiment pour soi. C'est le moment idéal pour apprendre, transmettre son savoir-faire ou s'engager dans une cause qui nous tient à cœur. En donnant un sens à ses journées, on entretient sa motivation et on préserve son bien-être psychologique.
+                    </p>
+
+                    <h2>Prendre soin de sa santé</h2>
+                    <p>
+                        Enfin, bien vieillir, c'est aussi prendre soin de son corps et de son esprit. Une alimentation équilibrée, une activité physique régulière et une stimulation intellectuelle continue sont les piliers d'une retraite en pleine forme. C'est en adoptant un mode de vie sain que l'on se donne les meilleures chances de profiter pleinement de cette nouvelle étape.
+                    </p>
+                </article>
+
+            </main>
+        </div>
+        
+        <!-- Related Blogs Section -->
+        <section class="w-full bg-gray-50 py-16 mt-8 rounded-2xl">
+            <div class="content-wrapper px-4 sm:px-6 lg:px-8">
+                <h2 class="section-title">Autres blogs</h2>
+                <div class="related-blogs-container">
+                    <!-- Blog Item 1 -->
+                    <div class="related-blog-item">
+                         <a href="blog1.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc17c64b495700e2f1bea0_Optimized-datPhoto1_5bec43dfda79f_N.webp" alt="Stratégies d'adaptation" class="w-full h-40 object-cover"></a>
+                        <h3>Stratégies d'adaptation</h3>
+                        <p>Les clés pour traverser les périodes de transition personnelle avec plus de résilience et de sérénité.</p>
+                    </div>
+
+                    <!-- Blog Item 2 -->
+                    <div class="related-blog-item">
+                        <a href="blog6.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc15d7c6e0fa223cddd0bc_Coach8.jpeg" alt="La Perception du corps chez les séniors" class="w-full h-40 object-cover"></a>
+                        <h3>La Perception du corps chez les séniors</h3>
+                        <p>Accepter les changements corporels et adopter une approche bienveillante est la clé pour bien vieillir.</p>
+                    </div>
+
+                    <!-- Blog Item 3 -->
+                    <div class="related-blog-item">
+                         <a href="blog2.html"><img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68cc162484a185dcb51e068f_Coach6.jpg" alt="Coach en Développement Transformationnel" class="w-full h-40 object-cover"></a>
+                        <h3>Coach en Développement Transformationnel</h3>
+                        <p>Pourquoi est-ce important pour les séniors de faire appel à un Coach en Développement Transformationnel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================== -->
+        <!-- FOOTER                                           -->
+        <!-- ================================================== -->
+        <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+            <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                        <ul class="space-y-2">
+                            <li><a href="../index.html" class="hover:underline">Accueil</a></li>
+                            <li><a href="../a-propos.html" class="hover:underline">À Propos</a></li>
+                            <li><a href="../services.html" class="hover:underline">Services</a></li>
+                            <li><a href="../contact.html" class="hover:underline">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                        <ul class="space-y-3">
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-300">
+                <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                    <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                    <span>© 2024 Senior Connect Space</span>
+                    <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- End of max-w-7xl container -->
+    
+    <script>
+        // --- Mobile Menu Script ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuToggle && mobileMenu) {
+            menuToggle.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+            window.addEventListener('click', (e) => { if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) { mobileMenu.classList.add('hidden'); } });
+        }
+    </script>
+</body>
+</html>
+

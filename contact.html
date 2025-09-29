@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Senior Connect Space - Contactez-nous pour un accompagnement personnalisé">
+    <meta name="keywords" content="seniors, coaching, accompagnement, transition, retraite, contact, formulaire">
+    <title>Contact - Senior Connect Space</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 
+        ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+        
+        /* Custom styles */
+        .text-custom-green {
+            color: #B4E031;
+        }
+        .bg-custom-green {
+            background-color: #B4E031;
+        }
+        .star-icon {
+            color: #B4E031;
+        }
+        .footer-social-icon {
+            color: #1a1a1a;
+            background-color: #f3f4f6;
+            border-radius: 50%;
+            padding: 8px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: #B4E031;
+        }
+        .footer-social-icon.facebook:hover { color: #1a1a1a; }
+        .footer-social-icon.instagram:hover { color: #1a1a1a; }
+        .footer-social-icon.twitter:hover { color: #1a1a1a; }
+        .footer-social-icon.linkedin:hover { color: #1a1a1a; }
+        
+        /* 
+        ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* Button Styles */
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+         /* 
+        ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+
+        /* 
+        ==============================================
+        BASE STYLES
+        ==============================================
+        */
+        html {
+            font-size: 100%; /* Set base font size to ensure consistency */
+        }
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; /* System font fallbacks that closely match */
+            color: #1a1a1a;
+            font-size: clamp(15px, 1vw, 18px);
+            line-height: 1.6;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+        /* 
+        ==============================================
+        HEADER & NAVIGATION STYLES
+        ==============================================
+        */
+        .header-bg {
+            background-color: #ffffff;
+        }
+        .contact-button {
+            background-color: #212121;
+            color: #B4E031;
+            font-size: 1rem;
+        }
+        .contact-button:hover {
+            background-color: #333333;
+        }
+        .menu-toggle-button {
+            color: #1a1a1a;
+        }
+        .menu-link {
+            color: rgba(26, 26, 26, 0.8);
+            position: relative;
+        }
+        .menu-link:hover {
+            color: #1a1a1a;
+        }
+        
+        .newsletter-form {
+            background-color: #ffffff;
+            border-radius: 9999px;
+            overflow: hidden;
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .newsletter-input {
+            flex-grow: 1;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            outline: none;
+        }
+        
+        .newsletter-button {
+            background-color: #B4E031;
+            color: #212121;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        
+        /* Additional styles needed */
+        .primary-title-font {
+            font-family: 'Great Vibes', cursive, 'Times New Roman', serif;
+            font-display: swap;
+        }
+        
+        .secondary-text-font {
+            font-family: 'Gelasio', 'Georgia', 'Times New Roman', serif;
+            font-display: swap;
+        }
+        
+        .highlight-bg {
+            background-color: #B4E031;
+        }
+        
+        .primary-button {
+            background-color: #212121;
+            color: #ffffff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .primary-button:hover {
+            background-color: #333333;
+        }
+        
+        .secondary-button {
+            background-color: transparent;
+            color: #212121;
+            border: 2px solid #212121;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .secondary-button:hover {
+            background-color: #212121;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="a-propos.html" class="menu-link px-2 py-1 transition-colors">A propos</a>
+                <a href="services.html" class="menu-link px-2 py-1 transition-colors">Services</a>
+                <a href="test.html" class="menu-link px-2 py-1 transition-colors">Tests</a>
+                <a href="blogs/main.html" class="menu-link px-2 py-1 transition-colors">Blogs</a>
+                <a href="contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="a-propos.html" class="menu-link w-full text-center py-2 rounded-md">A propos</a>
+                    <a href="services.html" class="menu-link w-full text-center py-2 rounded-md">Services</a>
+                    <a href="test.html" class="menu-link w-full text-center py-2 rounded-md">Tests</a>
+                    <a href="blogs/main.html" class="menu-link w-full text-center py-2 rounded-md">Blogs</a>
+                    <a href="contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contact Section -->
+        <section class="py-16 bg-white rounded-3xl shadow-lg">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between space-y-8 lg:space-y-0 lg:space-x-8">
+                <div class="flex-1 lg:max-w-xl">
+                    <h2 class="section-heading mb-4">
+                        <span class="bg-custom-green px-3 py-1 rounded-full whitespace-nowrap">Prenez contact</span>
+                    </h2>
+                    <h3 class="main-title italic mb-4">
+                        Contactez-nous
+                    </h3>
+                    <p class="paragraph-text text-gray-700 max-w-lg mb-8">
+                        Parce que chaque étape de vie mérite un accompagnement sur mesure, ne traversez pas la transition seul (e), avancez avec un coach.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-custom-green flex items-center justify-center">
+                                <i class="fa-regular fa-envelope text-black"></i>
+                            </div>
+                            <a href="mailto:tarelouis@gmail.com" class="text-gray-800 hover:underline">tarelouis@gmail.com</a>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-custom-green flex items-center justify-center">
+                                <i class="fa-solid fa-phone text-black"></i>
+                            </div>
+                            <a href="tel:+21694307163" class="text-gray-800 hover:underline">+21694307163</a>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-custom-green flex items-center justify-center">
+                                <i class="fa-solid fa-location-dot text-black"></i>
+                            </div>
+                            <p class="text-gray-800">4bis, Rue les Violettes; Ennekhilette, 2083 Ariana</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-1/2 p-8 bg-custom-green rounded-3xl shadow-lg">
+                    <form id="contactForm" class="space-y-6">
+                        <div id="formResponse" class="hidden p-4 rounded-xl mb-4"></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-gray-800 font-semibold mb-2">Nom</label>
+                                <input type="text" id="name" name="name" placeholder="Entrez votre nom" class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-black" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-800 font-semibold mb-2">Email</label>
+                                <input type="email" id="email" name="email" placeholder="Entrez votre email" class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-black" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-800 font-semibold mb-2">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Entrez votre numéro de téléphone" class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-black">
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-gray-800 font-semibold mb-2">Sujet</label>
+                                <input type="text" id="subject" name="subject" placeholder="Entrez le sujet" class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-black">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-800 font-semibold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tapez votre message..." class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-black" required></textarea>
+                        </div>
+                        <button type="submit" id="submitButton" class="w-full bg-black text-white py-3 rounded-full text-lg font-semibold hover:bg-gray-800 transition-colors">
+                            Envoyer
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+    </div><!-- End of max-w-7xl container -->
+
+    <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+        <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:underline">Accueil</a></li>
+                        <li><a href="a-propos.html" class="hover:underline">À Propos</a></li>
+                        <li><a href="services.html" class="hover:underline">Services</a></li>
+                        <li><a href="test.html" class="hover:underline">Tests</a></li>
+                        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Contact</h5>
+                    <ul class="space-y-2">
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-phone text-lg"></i></span>
+                            <a href="tel:+21694307163" class="hover:underline">+21694307163</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-envelope text-lg"></i></span>
+                            <a href="mailto:tarelous@gmail.com" class="hover:underline">tarelous@gmail.com</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="footer-social-icon"><i class="fas fa-map-marker-alt text-lg"></i></span>
+                            <span>4bis, Rue les Violettes; Ennekhilette, 2083 Ariana</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                        <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-8 border-gray-300">
+            <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                <span>© 2024 Senior Connect Space</span>
+                <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font loading script to reduce FOUT -->    
+    <script>
+        // Mobile menu functionality
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        window.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+        
+        // Contact form submission to Google Sheets
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contactForm');
+            const responseDiv = document.getElementById('formResponse');
+            const submitButton = document.getElementById('submitButton');
+            
+            // Google Apps Script deployed URL
+            const scriptURL = 'https://script.google.com/macros/s/AKfycbx4mmfPDNQwU0MnKBa5zwvJkgznsBOTvJZDfVHQ1eIlAUIX_gCpIWR6UvVEfOeSdJwu/exec';
+            
+            form.addEventListener('submit', e => {
+                e.preventDefault();
+                
+                // Disable button and show loading state
+                submitButton.disabled = true;
+                submitButton.textContent = 'Envoi en cours...';
+                
+                // Get current date and time
+                const now = new Date();
+                const formattedDate = now.toISOString();
+                
+                // Prepare form data
+                const formData = new FormData(form);
+                formData.append('timestamp', formattedDate);
+                
+                // Convert form data to URL encoded format
+                const data = new URLSearchParams();
+                for (const pair of formData) {
+                    data.append(pair[0], pair[1]);
+                }
+                
+                // Submit form data to Google Sheets
+                fetch(scriptURL, {
+                    method: 'POST',
+                    mode: 'no-cors', // This is important for cross-origin requests
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+                    body: data.toString()
+                })
+                    .then(response => {
+                        // Due to no-cors mode, we can't actually read the response
+                        // So we'll assume success if we get here
+                        return { success: true };
+                    })
+                    .then(data => {
+                        // Show success message
+                        responseDiv.innerHTML = 'Merci ! Votre message a été envoyé avec succès. Nous vous contacterons bientôt.';
+                        responseDiv.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+                        responseDiv.classList.add('bg-green-100', 'text-green-700');
+                        
+                        // Reset form
+                        form.reset();
+                    })
+                    .catch(error => {
+                        // Show error message
+                        responseDiv.innerHTML = 'Une erreur s\'est produite lors de l\'envoi du formulaire. Veuillez réessayer plus tard.';
+                        responseDiv.classList.remove('hidden', 'bg-green-100', 'text-green-700');
+                        responseDiv.classList.add('bg-red-100', 'text-red-700');
+                        console.error('Error:', error);
+                    })
+                    .finally(() => {
+                        // Re-enable button
+                        submitButton.disabled = false;
+                        submitButton.textContent = 'Envoyer';
+                        responseDiv.classList.remove('hidden');
+                        
+                        // Scroll to response message
+                        responseDiv.scrollIntoView({ behavior: 'smooth' });
+                    });
+            });
+        });
+
+        // Font loader to handle font loading events
+        if ('fonts' in document) {
+            Promise.all([
+                document.fonts.load('1em Inter'),
+                document.fonts.load('1em Great Vibes'),
+                document.fonts.load('1em Gelasio'),
+                document.fonts.load('1em Playfair Display'),
+                document.fonts.load('1em Montserrat'),
+                document.fonts.load('1em Italiana')
+            ]).then(() => {
+                document.documentElement.classList.add('fonts-loaded');
+            });
+        } else {
+            // Fallback for browsers without font loading API
+            document.documentElement.classList.add('fonts-loaded');
+        }
+    </script>
+</body>
+</html>

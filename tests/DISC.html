@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Découvrez votre profil comportemental avec notre test DISC gratuit. Un outil efficace pour mieux vous connaître et comprendre votre style de personnalité en 5 minutes.">
+    <meta name="keywords" content="test DISC, test de personnalité, DISC, seniors, coaching, bien-être, comportement, dominance, influence, stabilité, conformité, connaissance de soi">
+    <meta name="author" content="Tarek LOUSSAIEF">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="French">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://seniorconnectspace.com/tests/DISC.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seniorconnectspace.com/tests/DISC.html">
+    <meta property="og:title" content="Test de Personnalité DISC - Senior Connect Space">
+    <meta property="og:description" content="Découvrez votre profil comportemental avec notre test DISC gratuit en 5 minutes.">
+    <meta property="og:image" content="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://seniorconnectspace.com/tests/DISC.html">
+    <meta property="twitter:title" content="Test de Personnalité DISC - Senior Connect Space">
+    <meta property="twitter:description" content="Découvrez votre profil comportemental avec notre test DISC gratuit en 5 minutes.">
+    <meta property="twitter:image" content="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png">
+    
+    <title>Test de Personnalité DISC - Senior Connect Space</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+
+        /* ==============================================
+        BASE STYLES
+        ==============================================
+        */
+        body {
+            background-color: var(--off-white);
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+            font-size: clamp(14px, 1vw, 16px);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+        
+        /* ==============================================
+        BUTTONS & UI ELEMENTS
+        ==============================================
+        */
+        .section-badge {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 600;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+        }
+
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+            cursor: pointer;
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+        
+        /* ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* ==============================================
+        FOOTER STYLES
+        ==============================================
+        */
+        .footer-social-icon {
+            background-color: var(--off-white);
+            color: var(--near-black);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: var(--primary-green);
+            transform: scale(1.1);
+        }
+
+        /* Test specific styles */
+        .question-card {
+            background-color: var(--white);
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .radio-label {
+            display: block;
+            padding: 0.75rem 1.25rem;
+            border: 1px solid #e5e7eb;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: var(--font-ui);
+        }
+
+        .radio-label:hover {
+            background-color: #f9fafb;
+            border-color: #d1d5db;
+        }
+
+        input[type="radio"]:checked + .radio-label {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+            color: var(--near-black);
+            font-weight: 600;
+        }
+
+        input[type="radio"] {
+            display: none;
+        }
+
+        #result-container {
+            transition: opacity 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 sm:space-y-20 md:space-y-24 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        
+        <!-- ================================================== -->
+        <!-- HEADER SECTION                                   -->
+        <!-- ================================================== -->
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="../index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="../index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="../a-propos.html" class="menu-link px-2 py-1 transition-colors">A propos</a>
+                <a href="../services.html" class="menu-link px-2 py-1 transition-colors">Services</a>
+                <a href="../test.html" class="menu-link px-2 py-1 transition-colors" style="border-bottom: 2px solid var(--primary-green);">Tests</a>
+                <a href="../blogs/main.html" class="menu-link px-2 py-1 transition-colors">Blogs</a>
+                <a href="../contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="../index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="../a-propos.html" class="menu-link w-full text-center py-2 rounded-md">A propos</a>
+                    <a href="../services.html" class="menu-link w-full text-center py-2 rounded-md">Services</a>
+                    <a href="../test.html" class="menu-link w-full text-center py-2 rounded-md bg-gray-100">Tests</a>
+                    <a href="../blogs/main.html" class="menu-link w-full text-center py-2 rounded-md">Blogs</a>
+                    <a href="../contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ================================================== -->
+        <!-- DISC TEST SECTION                                  -->
+        <!-- ================================================== -->
+        <main class="w-full max-w-5xl mx-auto">
+            <!-- Introduction Section -->
+            <section class="p-8 rounded-3xl shadow-lg mb-12" style="background-color: var(--primary-green);">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:gap-8">
+                    <div class="lg:w-1/2 text-center lg:text-left">
+                        <h1 class="section-heading mb-2">Test 'DISC' de Personnalité</h1>
+                        <h2 class="main-title mb-4">Découvrez votre profil comportemental</h2>
+                        <p class="paragraph-text leading-relaxed max-w-3xl mx-auto lg:mx-0">
+                           Le test DISC est un outil psychométrique conçu pour mieux comprendre votre style de communication et de comportement. Basé sur les travaux du psychologue William Moulton Marston, il identifie quatre dimensions principales de la personnalité : la Dominance, l'Influence, la Stabilité et la Conformité.
+                        </p>
+                    </div>
+                    <div class="mt-8 lg:mt-0 lg:w-1/2">
+                        <img src="https://cdn.prod.website-files.com/68c17f450a3d9fad3254472d/68c72e453cfa78298b06d296_Coach.2.png" alt="Illustration d'un coach aidant une personne" class="rounded-2xl shadow-md mx-auto">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- How it works Section -->
+            <section class="mb-12">
+                 <div class="text-center p-8 rounded-3xl shadow-lg bg-white">
+                    <h2 class="section-heading mb-4">Comprendre les 4 dimensions du DISC</h2>
+                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                        <div class="p-4 rounded-xl bg-gray-50">
+                            <h3 class="font-bold text-red-600">Dominance (D)</h3>
+                            <p>Comment vous répondez aux problèmes et aux défis. Les personnes ayant un style D élevé sont souvent directes, décisives et axées sur les résultats.</p>
+                        </div>
+                         <div class="p-4 rounded-xl bg-gray-50">
+                            <h3 class="font-bold text-yellow-500">Influence (I)</h3>
+                            <p>Comment vous influencez les autres. Les personnes ayant un style I élevé sont généralement optimistes, sociables et persuasives.</p>
+                        </div>
+                         <div class="p-4 rounded-xl bg-gray-50">
+                            <h3 class="font-bold text-green-600">Stabilité (S)</h3>
+                            <p>Comment vous répondez au rythme de l'environnement. Les personnes ayant un style S élevé sont souvent calmes, patientes et coopératives.</p>
+                        </div>
+                         <div class="p-4 rounded-xl bg-gray-50">
+                            <h3 class="font-bold text-blue-600">Conformité (C)</h3>
+                            <p>Comment vous répondez aux règles et aux procédures. Les personnes ayant un style C élevé sont généralement précises, analytiques et soucieuses de la qualité.</p>
+                        </div>
+                    </div>
+                    <h3 class="sub-heading mt-8 mb-2">Comment fonctionne le test ?</h3>
+                    <p class="paragraph-text max-w-3xl mx-auto">Le test est simple et rapide. Pour chaque question, choisissez l'adjectif qui vous décrit le mieux. Il n'y a pas de bonnes ou de mauvaises réponses. Répondez honnêtement pour obtenir le profil le plus précis possible.</p>
+                 </div>
+            </section>
+
+            <!-- Questions Section -->
+            <section id="disc-test-form">
+                <h3 class="sub-heading text-center mb-6 font-bold">Questions du Test DISC</h3>
+                <!-- Questions will be dynamically inserted here by JS -->
+            </section>
+            
+            <div class="text-center mt-8">
+                <button id="calculate-btn" class="primary-button text-lg px-12 py-4">Voir mon profil</button>
+            </div>
+
+            <!-- Result Section -->
+            <section id="result-container" class="opacity-0 pointer-events-none mt-12">
+                 <div class="text-center p-8 rounded-3xl shadow-lg bg-white">
+                    <h2 class="section-heading mb-4">Bilan de votre test</h2>
+                    <p class="paragraph-text text-xl mb-2">Votre profil dominant est :</p>
+                    <div id="result-text" class="paragraph-text text-lg font-semibold p-4 rounded-xl mt-4"></div>
+                </div>
+            </section>
+
+             <!-- Approach Section -->
+              <section class="text-center p-6 rounded-3xl mt-12" style="background-color: var(--primary-green);">
+                  <h3 class="sub-heading mb-2">Approche et Outils</h3>
+                  <p class="paragraph-text text-sm italic">
+                    Cette approche, solution ou ce processus est supporté, de plus, par des outils d’évaluation psychométriques qui fournissent des informations objectives sur les motivations profondes, les forces et les zones de développement d’une personne.
+                  </p>
+              </section>
+        </main>
+
+
+        <!-- ================================================== -->
+        <!-- FOOTER                                           -->
+        <!-- ================================================== -->
+        <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+            <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                        <ul class="space-y-2">
+                            <li><a href="../index.html" class="hover:underline">Accueil</a></li>
+                            <li><a href="../a-propos.html" class="hover:underline">À Propos</a></li>
+                            <li><a href="../services.html" class="hover:underline">Services</a></li>
+                            <li><a href="../test.html" class="hover:underline">Tests</a></li>
+                            <li><a href="../contact.html" class="hover:underline">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Contact</h5>
+                        <ul class="space-y-2">
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-phone text-lg"></i></span>
+                                <a href="tel:+21694307163" class="hover:underline">+21694307163</a>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-envelope text-lg"></i></span>
+                                <a href="mailto:tarelous@gmail.com" class="hover:underline">tarelous@gmail.com</a>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-map-marker-alt text-lg"></i></span>
+                                <span>4bis, Rue les Violettes; Ennekhilette, 2083 Ariana</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                        <ul class="space-y-3">
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-300">
+                <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                    <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                    <span>© 2024 Senior Connect Space</span>
+                    <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom Alert Modal -->
+        <div id="custom-alert" class="fixed inset-0 z-50 hidden items-center justify-center bg-black bg-opacity-50 transition-opacity duration-300">
+            <div class="bg-white w-full max-w-sm rounded-2xl p-6 text-center shadow-xl transform scale-95 transition-transform duration-300">
+                <h3 class="sub-heading mb-4">Attention</h3>
+                <p id="alert-message" class="paragraph-text mb-6">Veuillez répondre à toutes les questions avant de voir votre profil.</p>
+                <button id="alert-close-btn" class="primary-button">Compris</button>
+            </div>
+        </div>
+
+    </div><!-- End of max-w-7xl container -->
+    
+    <script>
+        // --- Mobile Menu Script ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuToggle && mobileMenu) {
+            menuToggle.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+            window.addEventListener('click', (e) => { if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) { mobileMenu.classList.add('hidden'); } });
+        }
+        
+        // --- DISC Test Logic ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const questions = [
+                {
+                    text: "Je suis une personne...",
+                    options: [
+                        { text: "Enthousiaste", value: "I" },
+                        { text: "Précise", value: "C" },
+                        { text: "Décidée", value: "D" },
+                        { text: "Patiente", value: "S" }
+                    ]
+                },
+                {
+                    text: "Je suis perçu(e) comme...",
+                    options: [
+                        { text: "Calme", value: "S" },
+                        { text: "Logique", value: "C" },
+                        { text: "Confiant(e)", value: "D" },
+                        { text: "Sociable", value: "I" }
+                    ]
+                },
+                {
+                    text: "J'aime les environnements...",
+                    options: [
+                        { text: "Harmonieux", value: "S" },
+                        { text: "Structurés", value: "C" },
+                        { text: "Compétitifs", value: "D" },
+                        { text: "Stimulants", value: "I" }
+                    ]
+                },
+                {
+                    text: "Face à un conflit, j'ai tendance à...",
+                    options: [
+                        { text: "Chercher le compromis", value: "S" },
+                        { text: "Analyser les faits", value: "C" },
+                        { text: "Prendre les choses en main", value: "D" },
+                        { text: "Persuader les autres", value: "I" }
+                    ]
+                },
+                {
+                    text: "Je prends des décisions basées sur...",
+                    options: [
+                        { text: "Les faits et les données", value: "C" },
+                        { text: "L'intuition et l'enthousiasme", value: "I" },
+                        { text: "La rapidité et les résultats", value: "D" },
+                        { text: "Le consensus et la sécurité", value: "S" }
+                    ]
+                },
+                {
+                    text: "Mon rythme de travail est plutôt...",
+                    options: [
+                        { text: "Méthodique et organisé", value: "C" },
+                        { text: "Spontané et rapide", value: "I" },
+                        { text: "Constant et prévisible", value: "S" },
+                        { text: "Direct et énergique", value: "D" }
+                    ]
+                },
+                {
+                    text: "J'ai besoin de...",
+                    options: [
+                        { text: "Stabilité et de sécurité", value: "S" },
+                        { text: "Précision et de qualité", value: "C" },
+                        { text: "Liberté et de défis", value: "D" },
+                        { text: "Reconnaissance et d'interactions", value: "I" }
+                    ]
+                },
+                {
+                    text: "Ma plus grande peur est...",
+                    options: [
+                        { text: "La perte de stabilité", value: "S" },
+                        { text: "De faire des erreurs", value: "C" },
+                        { text: "De perdre le contrôle", value: "D" },
+                        { text: "D'être rejeté(e)", value: "I" }
+                    ]
+                },
+                {
+                    text: "Je motive les autres par...",
+                    options: [
+                        { text: "Mon optimisme", value: "I" },
+                        { text: "Ma logique", value: "C" },
+                        { text: "Mon assurance", value: "D" },
+                        { text: "Mon soutien", value: "S" }
+                    ]
+                },
+                {
+                    text: "Pour moi, le plus important est...",
+                    options: [
+                        { text: "La coopération", value: "S" },
+                        { text: "L'exactitude", value: "C" },
+                        { text: "La victoire", value: "D" },
+                        { text: "La popularité", value: "I" }
+                    ]
+                }
+            ];
+
+            const formContainer = document.getElementById('disc-test-form');
+            questions.forEach((q, index) => {
+                const qNum = index + 1;
+                let optionsHtml = '';
+                q.options.forEach((opt, optIndex) => {
+                    optionsHtml += `
+                        <div class="flex-shrink-0">
+                            <input type="radio" id="q${qNum}_o${optIndex}" name="q${qNum}" value="${opt.value}">
+                            <label for="q${qNum}_o${optIndex}" class="radio-label">${opt.text}</label>
+                        </div>
+                    `;
+                });
+
+                const questionHtml = `
+                    <div class="question-card">
+                        <p class="paragraph-text font-semibold mb-4">${qNum}/ ${q.text}</p>
+                        <div class="flex flex-wrap gap-2 justify-center">${optionsHtml}</div>
+                    </div>
+                `;
+                formContainer.innerHTML += questionHtml;
+            });
+            
+            const calculateBtn = document.getElementById('calculate-btn');
+            const resultContainer = document.getElementById('result-container');
+            const resultText = document.getElementById('result-text');
+            const customAlert = document.getElementById('custom-alert');
+            const alertCloseBtn = document.getElementById('alert-close-btn');
+            const customAlertModal = customAlert.querySelector('div');
+
+            function showAlert() {
+                customAlert.classList.remove('hidden');
+                customAlert.classList.add('flex');
+                setTimeout(() => {
+                    customAlert.classList.add('opacity-100');
+                    customAlertModal.classList.remove('scale-95');
+                }, 10);
+            }
+
+            function hideAlert() {
+                customAlert.classList.remove('opacity-100');
+                customAlertModal.classList.add('scale-95');
+                setTimeout(() => {
+                    customAlert.classList.add('hidden');
+                    customAlert.classList.remove('flex');
+                }, 300);
+            }
+
+            alertCloseBtn.addEventListener('click', hideAlert);
+            
+            calculateBtn.addEventListener('click', function() {
+                let scores = { D: 0, I: 0, S: 0, C: 0 };
+                const totalQuestions = questions.length;
+                let answeredQuestions = 0;
+                
+                for (let i = 1; i <= totalQuestions; i++) {
+                    const selectedOption = document.querySelector(`input[name="q${i}"]:checked`);
+                    if (selectedOption) {
+                        answeredQuestions++;
+                        scores[selectedOption.value]++;
+                    }
+                }
+
+                if (answeredQuestions < totalQuestions) {
+                    showAlert();
+                    return;
+                }
+                
+                // Find the profile with the highest score
+                let maxScore = 0;
+                let dominantProfile = '';
+                for (const profile in scores) {
+                    if (scores[profile] > maxScore) {
+                        maxScore = scores[profile];
+                        dominantProfile = profile;
+                    }
+                }
+                
+                let interpretation = '';
+                let bgColor = '';
+                let profileName = '';
+
+                switch(dominantProfile) {
+                    case 'D':
+                        profileName = "Dominance (D)";
+                        interpretation = "Vous êtes orienté(e) vers l'action et les résultats. Vous êtes direct(e), confiant(e) et aimez les défis.";
+                        bgColor = 'bg-red-100';
+                        break;
+                    case 'I':
+                        profileName = "Influence (I)";
+                        interpretation = "Vous êtes sociable, optimiste et persuasif(ve). Vous aimez collaborer et influencer positivement votre entourage.";
+                        bgColor = 'bg-yellow-100';
+                        break;
+                    case 'S':
+                        profileName = "Stabilité (S)";
+                        interpretation = "Vous êtes calme, patient(e) et fiable. Vous appréciez les environnements harmonieux et travaillez bien en équipe.";
+                        bgColor = 'bg-green-100';
+                        break;
+                    case 'C':
+                        profileName = "Conformité (C)";
+                        interpretation = "Vous êtes précis(e), analytique et soucieux(se) des détails. Vous valorisez la qualité, la précision et le respect des règles.";
+                        bgColor = 'bg-blue-100';
+                        break;
+                }
+                
+                resultText.innerHTML = `<strong class="text-xl">${profileName}</strong><br>${interpretation}`;
+                resultText.className = `paragraph-text text-lg font-semibold p-4 rounded-xl mt-4 ${bgColor}`;
+
+
+                resultContainer.style.opacity = '1';
+                resultContainer.style.pointerEvents = 'auto';
+                resultContainer.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

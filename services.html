@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="Senior Connect Space - Votre partenaire de confiance pour un accompagnement sur mesure à chaque étape de votre vie.">
+    <meta name="keywords" content="seniors, coaching, accompagnement, transition, retraite, consulting, formation">
+    <title>Senior Connect Space - Services</title>
+    
+    <!-- Google Fonts CSS Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 
+        ==============================================
+        NEW STYLE GUIDE IMPLEMENTATION
+        ==============================================
+        */
+
+        :root {
+            /* Color Palette */
+            --primary-green: #B4E031;
+            --near-black: #111827;
+            --white: #FFFFFF;
+            --off-white: #F3F4F6;
+
+            /* Font Families */
+            --font-main-title: 'Great Vibes', cursive;
+            --font-paragraph: 'Gelasio', serif;
+            --font-ui: 'Montserrat', sans-serif;
+        }
+        
+        /* Base Styles & Font Strategy */
+        html { font-size: 100%; }
+        body {
+            background-color: var(--off-white);
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+            font-size: clamp(14px, 1vw, 16px);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+        
+        /* 
+        ==============================================
+        HEADER & NAVIGATION
+        ==============================================
+        */
+        .header-bg {
+            background-color: var(--white);
+        }
+        .menu-link {
+            font-family: var(--font-ui);
+            color: var(--near-black);
+            font-weight: 500;
+            font-size: clamp(0.85rem, 0.95vw, 1rem);
+        }
+        .menu-link:hover {
+            color: var(--primary-green);
+        }
+        
+        /* Button Styles */
+        .primary-button {
+            background-color: var(--primary-green);
+            color: var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+        .primary-button:hover {
+            background-color: var(--near-black);
+            color: var(--primary-green);
+            transform: translateY(-2px);
+            border-color: var(--near-black);
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: var(--near-black);
+            border: 2px solid var(--near-black);
+            font-family: var(--font-ui);
+            font-weight: 700;
+            font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+            padding: 0.7rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: var(--near-black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        /* 
+        ==============================================
+        TYPOGRAPHY & RESPONSIVE SIZING
+        ==============================================
+        */
+        .main-title {
+            font-family: var(--font-main-title);
+            font-size: clamp(2rem, 4.5vw, 3.25rem); 
+            font-weight: 400;
+            color: var(--near-black);
+        }
+
+        .section-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--near-black);
+        }
+        
+        .sub-heading {
+            font-family: var(--font-ui);
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: var(--near-black);
+        }
+        
+        .card-title {
+            font-family: var(--font-ui);
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-weight: 600;
+        }
+
+        .paragraph-text {
+            font-family: var(--font-paragraph);
+            color: var(--near-black);
+        }
+        /* Buttons */
+        .service-button {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .service-button:hover { background-color: #333333; transform: translateY(-2px); }
+        /* Mobile Menu */
+        @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        .mobile-menu { animation: slideIn 0.3s forwards; }
+        .mobile-menu.hidden { display: none; }
+        /* Custom Styles from original services.html */
+        .text-custom-green { color: #B4E031; }
+        .bg-custom-green { background-color: #B4E031; }
+        /* Footer */
+        .footer-social-icon {
+            color: #1a1a1a;
+            background-color: #f3f4f6;
+            border-radius: 50%;
+            padding: 8px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+        .footer-social-icon:hover {
+            background-color: #B4E031;
+        }
+        .footer-social-icon.facebook:hover { color: #1a1a1a; }
+        .footer-social-icon.instagram:hover { color: #1a1a1a; }
+        .footer-social-icon.linkedin:hover { color: #1a1a1a; }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="w-full max-w-7xl mx-auto space-y-16 px-4 sm:px-6 md:px-8 lg:px-12 pt-10 pb-6">
+        <header class="header-bg shadow-lg rounded-full px-5 sm:px-8 py-4 w-full flex justify-between items-center transition-all duration-300 relative">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Seniors Connect Space Logo" class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain rounded-xl">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4 lg:space-x-6">
+                <a href="index.html" class="menu-link px-2 py-1 transition-colors">Accueil</a>
+                <a href="a-propos.html" class="menu-link px-2 py-1 transition-colors">A propos</a>
+                <a href="services.html" class="menu-link px-2 py-1 transition-colors" style="border-bottom: 2px solid var(--primary-green);">Services</a>
+                <a href="test.html" class="menu-link px-2 py-1 transition-colors">Tests</a>
+                <a href="blogs/main.html" class="menu-link px-2 py-1 transition-colors">Blogs</a>
+                <a href="contact.html" class="primary-button shadow-md">Contact</a>
+            </nav>
+            <div class="md:hidden flex items-center">
+                <button id="menu-toggle" class="p-2 rounded-full transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-near-black" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 z-50 p-4 transition-all duration-300 ease-in-out">
+                <div class="header-bg rounded-2xl shadow-xl flex flex-col items-center py-4 px-2 space-y-4">
+                    <a href="index.html" class="menu-link w-full text-center py-2 rounded-md">Accueil</a>
+                    <a href="a-propos.html" class="menu-link w-full text-center py-2 rounded-md">A propos</a>
+                    <a href="services.html" class="menu-link w-full text-center py-2 rounded-md bg-gray-100">Services</a>
+                    <a href="test.html" class="menu-link w-full text-center py-2 rounded-md">Tests</a>
+                    <a href="blogs/main.html" class="menu-link w-full text-center py-2 rounded-md">Blogs</a>
+                    <a href="contact.html" class="primary-button w-full text-center shadow-md">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- "Nos Services" with image -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col lg:flex-row items-center lg:space-x-8">
+                        <div class="flex-1 lg:max-w-xl mb-8 lg:mb-0">
+                            <h2 class="mb-4"><span class="bg-custom-green px-3 py-1 rounded-full whitespace-nowrap" style="font-family: var(--font-main-title); font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 400;">Nos Services</span></h2>
+                            <h3 class="text-3xl sm:text-4xl lg:text-5xl font-light italic mb-4 accent-font">Nous sommes un cabinet de coaching et de consulting en développement personnel pour les séniors</h3>
+                            <p class="text-gray-700 max-w-lg mb-8">Les périodes de transition - qu'il s'agisse du passage à la retraite, d'un changement de rôle familial, d'un déménagement ou d'un ajustement à une nouvelle réalité physique ou émotionnelle - marquent des moments charnières dans la vie des séniors. Ces étapes, souvent porteuses d'incertitudes, peuvent aussi ouvrir la voie à un renouveau, une redéfinition de soi et un regain de sens. C'est pourquoi notre équipe dans seniorsconnectspace met à votre disposition des services sous formes de programmes personnalisés et pratiques afin de vous accompagner dans le développement de vos compétences et capacités personnelles et professionnelles pour surmonter et dépasser ces aléas de la vie.</p>
+                            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                                <a href="contact.html" class="bg-black text-white py-3 px-6 rounded-full text-lg font-semibold hover:bg-gray-800 transition-colors inline-block text-center">Prenez Contact</a>
+                                <a href="tel:+21694307163" class="bg-gray-200 text-gray-800 py-3 px-6 rounded-full text-lg font-semibold hover:bg-gray-300 transition-colors inline-block text-center">Réservez un appel</a>
+                            </div>
+                        </div>
+                        <div class="flex-1 w-full lg:w-1/2">
+                            <img src="https://i.ibb.co/4cv91pN/68cc13bfdc5e1ac99bdb140f-2-couples-s-niors.jpg" alt="Group of smiling seniors" class="w-full h-auto rounded-3xl shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- "Champs d'Activités" Section -->
+            <section id="services" class="py-16 md:py-24 bg-white rounded-3xl shadow-sm">
+                <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 class="sub-heading text-gray-500 tracking-widest uppercase">Champs d'Activités</h2>
+                    <h3 class="main-title mt-2 text-gray-800" style="font-family: var(--font-main-title); font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 400;">Nos Services</h3>
+                    <p class="paragraph-text mt-6 max-w-3xl mx-auto text-base sm:text-lg md:text-xl text-gray-600">
+                        Partant du fait que chacun de nous traverse plusieurs cycles de transitions et de changements dans sa vie, avec des ruptures variables en intensité et gravité, frôlant parfois des crises existentielles personnelles et/ou professionnelles. Cela devient plus important pour les Séniors. Les périodes de transition – qu’il s’agisse du passage à la retraite, d’un changement de rôle familial, d’un déménagement ou d’un ajustement à une nouvelle réalité physique ou émotionnelle – marquent des moments charnières dans la vie des séniors. Ces étapes, souvent porteuses d’incertitudes, peuvent aussi ouvrir la voie à un renouveau, une redéfinition de soi et un regain de sens. C'est pourquoi notre équipe dans seniorsconnectspace met à votre disposition des services sous formes de programmes personnalisés et pratiques afin de vous accompagner dans le développement de vos compétences et de vos capacités personnelles et professionnelles pour surmonter et dépasser ces aléas de la vie.
+                    </p>
+                </div>
+                <div class="mt-16 grid gap-10 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="bg-gray-50 rounded-2xl p-8 flex flex-col items-center text-center">
+                        <img src="https://i.ibb.co/p6j4391Q/68cc08cf4ed45a66512d0a51-Balle-image-coaching.jpg" alt="Coaching" class="h-32 w-auto mb-6 rounded-lg shadow">
+                        <h4 class="card-title text-2xl text-gray-800">Coaching</h4>
+                        <p class="mt-4 text-gray-600 flex-grow">Programmes d'accompagnement, pour vous aider à surmonter les aléas des cycles de transition personnelle et professionnelle.</p>
+
+                    </div>
+                    <div class="bg-gray-50 rounded-2xl p-8 flex flex-col items-center text-center">
+                        <img src="https://i.ibb.co/xK1T0gh9/68cc11f437876bc16ec0d5a3-coach-professionnel.webp" alt="Consulting" class="h-32 w-auto mb-6 rounded-lg shadow">
+                        <h4 class="card-title text-2xl text-gray-800">Consulting</h4>
+                        <p class="mt-4 text-gray-600 flex-grow">Nos Services de Consulting concernent les domaines des Transitions de vie, des Changements et du développement personnel.</p>
+
+                    </div>
+                    <div class="bg-gray-50 rounded-2xl p-8 flex flex-col items-center text-center">
+                        <img src="https://i.ibb.co/WJX0m1K/68cd1f37541fbc821c974bbf-Gemini-formation-xb0i2txb0i2txb0i.png" alt="Training" class="h-32 w-auto mb-6 rounded-lg shadow">
+                        <h4 class="card-title text-2xl text-gray-800">Training</h4>
+                        <p class="mt-4 text-gray-600 flex-grow">Programme de formation : séminaires, conférences, workshop, webinaires...sur des thématiques de Transition Existentielle et de changement.</p>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- "Nos partenaires" Section -->
+            <section class="py-16 bg-gray-100">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-8 text-center">Nos partenaires</h2>
+                    <div class="flex flex-wrap items-center justify-center space-x-4 space-y-4 sm:space-y-0">
+                        <img src="https://i.ibb.co/3W6m74h/Logoispum.png" alt="Logoipsum" class="h-12 w-auto"><img src="https://i.ibb.co/3W6m74h/Logoispum.png" alt="Logoipsum" class="h-12 w-auto"><img src="https://i.ibb.co/3W6m74h/Logoispum.png" alt="Logoipsum" class="h-12 w-auto"><img src="https://i.ibb.co/3W6m74h/Logoispum.png" alt="Logoipsum" class="h-12 w-auto"><img src="https://i.ibb.co/3W6m74h/Logoispum.png" alt="Logoipsum" class="h-12 w-auto">
+                    </div>
+                </div>
+            </section>
+
+            <!-- "Statistiques" Section -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col items-center text-center mb-12">
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">Statistiques de notre cabinet</h2>
+                        <p class="text-gray-700 max-w-2xl mb-8">Les chiffres parlent d'eux-mêmes. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs et à transformer leur vie.</p>
+                        <a href="contact.html" class="bg-custom-green text-gray-800 py-2 px-4 rounded-full text-sm font-semibold hover:bg-gray-300 transition-colors inline-block">Prenez Contact</a>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+                        <div class="bg-custom-green p-6 rounded-3xl shadow-lg text-center"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2">98%</p><h4 class="text-xl font-semibold mb-2">Taux de satisfaction</h4><p class="text-sm text-gray-800">Seniorsconnectspace affiche un taux de satisfaction client impressionnant de 98%.</p></div>
+                        <div class="bg-white p-6 rounded-3xl shadow-lg text-center"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2 text-black">236+</p><h4 class="text-xl font-semibold mb-2 text-black">clients satisfaits</h4><p class="text-sm text-gray-800">Nous avons eu le privilège de collaborer avec un public très varié.</p></div>
+                        <div class="bg-black p-6 rounded-3xl shadow-lg text-center text-white"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2 text-custom-green">100%</p><h4 class="text-xl font-semibold mb-2">travail d'Excellence</h4><p class="text-sm text-gray-400">Nous travaillerons d'arrache-pied à 100 %, quoi qu'il en coûte.</p></div>
+                        <div class="bg-white p-6 rounded-3xl shadow-lg text-center"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2 text-black">3+</p><h4 class="text-xl font-semibold mb-2 text-black">ans d'expérience</h4><p class="text-sm text-gray-800">« Parce qu'il n'est jamais trop tard pour grandir et s'épanouir... »</p></div>
+                        <div class="bg-black p-6 rounded-3xl shadow-lg text-center text-white"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2 text-custom-green">10</p><h4 class="text-xl font-semibold mb-2">Pays où les clients sont répartis</h4><p class="text-sm text-gray-400">Avec des clients répartis dans plus de 10 pays...</p></div>
+                        <div class="bg-custom-green p-6 rounded-3xl shadow-lg text-center"><p class="text-5xl lg:text-6xl font-bold accent-font mb-2 text-black">24/7</p><h4 class="text-xl font-semibold mb-2 text-black">Soutien de notre équipe</h4><p class="text-sm text-gray-800">Notre engagement envers nos clients va au-delà des heures normales de bureau.</p></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white rounded-3xl shadow-sm py-12 mt-20">
+            <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Navigation</h5>
+                        <ul class="space-y-2">
+                            <li><a href="index.html" class="hover:underline">Accueil</a></li>
+                            <li><a href="a-propos.html" class="hover:underline">À Propos</a></li>
+                            <li><a href="services.html" class="hover:underline">Services</a></li>
+                            <li><a href="test.html" class="hover:underline">Tests</a></li>
+                            <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Contact</h5>
+                        <ul class="space-y-2">
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-phone text-lg"></i></span>
+                                <a href="tel:+21694307163" class="hover:underline">+21694307163</a>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-envelope text-lg"></i></span>
+                                <a href="mailto:tarelous@gmail.com" class="hover:underline">tarelous@gmail.com</a>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="footer-social-icon"><i class="fas fa-map-marker-alt text-lg"></i></span>
+                                <span>4bis, Rue les Violettes; Ennekhilette, 2083 Ariana</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-lg mb-4">Suivez-nous</h5>
+                        <ul class="space-y-3">
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-facebook-f text-lg"></i></span><span>Facebook</span></a></li>
+                            <li><a href="#" class="flex items-center space-x-3 hover:text-gray-500"><span class="footer-social-icon"><i class="fab fa-instagram text-lg"></i></span><span>Instagram</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-300">
+                <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+                    <img src="https://i.ibb.co/Qjd6xFwq/68c67740da1d1ea0ab845777-Logo-site-Webflow.png" alt="Company Logo" class="h-8 sm:h-10 mb-4 sm:mb-0 object-contain">
+                    <span>© 2024 Senior Connect Space</span>
+                    <span>Designed & Developed by <a href="#" class="hover:underline">digiplus-xtfp</a></span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        window.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+
+    <!-- Font loading script to reduce FOUT -->    
+    <script>
+        // Font loader to handle font loading events
+        if ('fonts' in document) {
+            Promise.all([
+                document.fonts.load('1em Inter'),
+                document.fonts.load('1em Great Vibes'),
+                document.fonts.load('1em Gelasio'),
+                document.fonts.load('1em Playfair Display'),
+                document.fonts.load('1em Montserrat'),
+                document.fonts.load('1em Italiana')
+            ]).then(() => {
+                document.documentElement.classList.add('fonts-loaded');
+            });
+        } else {
+            // Fallback for browsers without font loading API
+            document.documentElement.classList.add('fonts-loaded');
+        }
+    </script>
+</body>
+</html>
